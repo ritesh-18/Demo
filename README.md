@@ -69,3 +69,14 @@ VITE_API_BASE_URL=http://localhost:5000
 ```
 
 The frontend intentionally reads the API URL from `VITE_API_BASE_URL`; there is no hardcoded API origin and no proxy configuration.
+
+## Next.js Version
+
+A standalone Next.js version is also available in `nextjs-app/`.
+
+It contains both the frontend and backend API routes inside one Next.js app:
+
+- UI: `nextjs-app/app/page.jsx`
+- API: `nextjs-app/app/api/expenses/route.js`
+
+See `nextjs-app/README.md` for setup.
