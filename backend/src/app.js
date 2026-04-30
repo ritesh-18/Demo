@@ -9,7 +9,7 @@ export const app = express();
 app.use(helmet());
 app.use(
   cors({
-    origin: process.env.FRONTEND_ORIGIN || '*'
+    origin:'*'
   })
 );
 app.use(express.json({ limit: '32kb' }));
